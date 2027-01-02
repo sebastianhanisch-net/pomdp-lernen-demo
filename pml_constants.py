@@ -85,5 +85,5 @@ PRESET_HELP = {
                          "ganz erreicht sie nur der abnehmende), der zufällige bleibt wie ohne jede Meldung. Voreinstellung."),
     "Mit eigener Aktion": "Tiger: im Gedächtnis steht auch, was man selbst getan hat.",
     "Keiner schafft es": "Gang mit den letzten drei Meldungen: keiner der vier Lerner kommt über das Ergebnis ohne jede Meldung.",
-    "Schief probiert": "Reiter 2: im Gang öfter nach links probieren verschiebt das Ziel des Lerners.",
+    "Schief probiert": "Reiter 2: im Gang mit eigener Aktion im Gedächtnis verschiebt häufigeres Probieren nach links das Ziel des Lerners.",
 }

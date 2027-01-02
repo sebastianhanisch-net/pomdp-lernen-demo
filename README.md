@@ -10,7 +10,7 @@ Teil der Reihe „Teilbeobachtbare Entscheidungen“: [Reicht die letzte Meldung
 
 1. **Zwei Welten.** Der **Tiger** hinter einer von zwei Türen (hören −1, mit Gehör q richtig; die richtige Tür +10, die falsche −100; danach liegt er neu), mit q = 0,85 und q = 0,95. Der **Lagerroboter im Gang** (vier Zellen, Ziel am rechten Ende; links und rechts je −1 und mit 0,9 erfolgreich; abliefern im Ziel +10, sonst −30; der Sensor „Stirnwand“ oder „Regalgang“ stimmt mit 0,9).
 2. **Was lernt der Lerner?** Vier Lerner (konstant, abnehmend, optimistisch, zufällig) als Balken: Median von 30 Läufen mit kleinstem und größtem, dazu die **beste Regel dieses Gedächtnisses**, das **Ziel bei zufälligem Probieren** (aus dem Modell berechnet), **blind** und **Belief-optimal**.
-3. **Wie man probiert.** Beim zufällig probierenden Lerner lässt sich sein Ziel ausrechnen; in 6 von 11 Kombinationen hängt es davon ab, wie oft er welche Aktion probiert.
+3. **Wie man probiert.** Beim zufällig probierenden Lerner lässt sich sein Ziel ausrechnen; in 6 von 11 Kombinationen ändert es sich, wenn der Anteil der ersten Aktion zwischen 20 und 80 % variiert wird.
 4. **Live:** ein einzelner Lauf mit 30 000 Schritten zum Selberrechnen.
 
 ## Kernaussage
@@ -57,7 +57,7 @@ Ziel des zufällig probierenden Lerners, je Anteil der ersten Aktion (Tiger: hö
 
 Werden die kurzen Vorgeschichten aus dem Modell optimal gesetzt (Startfenster „eigen“, Median nach 200 000 Schritten, je Lerner getrennt abgestimmt), liefert der Anfang bei manchen Gedächtnissen aus nur Meldungen schon allein alles, was die Lerner erreichen (Tiger 0,85 mit drei Meldungen, beide Gang-Fälle). „Präfix allein“ heißt: in allen vollen Fenstern dieselbe feste Aktion, ohne Lernen. Deshalb führt die Demo „selbst gelernt“.
 
-Die Lerner dieser Tabelle lernen in einem einzigen langen Lauf ohne Neustarts, das Gedächtnis ist zu Beginn mit dem Zeichen 0 gefüllt; nur bewertet wird mit den aus dem Modell gesetzten kurzen Vorgeschichten. Auch das Ziel bei zufälligem Probieren ist hier ohne Neustarts gerechnet und deshalb ein anderes als oben.
+Die Lerner dieser Tabelle lernen in einem einzigen langen Lauf ohne Neustarts, das Gedächtnis ist zu Beginn mit dem Zeichen 0 gefüllt; nur bewertet wird mit den aus dem Modell gesetzten kurzen Vorgeschichten. Auch das Ziel bei zufälligem Probieren ist hier ohne Neustarts gerechnet; bei den Gedächtnissen aus nur Meldungen ist es ein anderes als oben, mit eigener Aktion dasselbe.
 
 | Welt und Gedächtnis | beste Regel | Präfix allein | Ziel bei zufälligem Probieren (ohne Neustarts) | konstant | abnehmend | optimistisch | zufällig |
 |---|---|---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Für q = 0,95 ergibt das V_H = 36,41 und V_N = 33,59, gleich der besten Regel di
 * Zwei Welten in drei Einstellungen, Gedächtnis höchstens fünf Zeichen. Größere Welten, längere Gedächtnisse und andere Neustart-Wahrscheinlichkeiten sind nicht gemessen.
 * „Beste Regel“ ist bei den längeren Gedächtnissen ein gefundener Wert (ein Lerner könnte ihn übertreffen); das beste Verfahren wird je Kombination nachträglich gewählt.
 * Welcher Lerner vorn liegt, hängt vom Lernbudget ab: Nach 200 000 Schritten liegt der abnehmende im Median in keiner Kombination hinter einem anderen (allein vorn in 5, sonst gleichauf), nach 30 000 Schritten (mit den auf 200 000 Schritte abgestimmten Einstellungen) liegt der konstante in 5 Kombinationen allein vorn.
-* Das Ziel bei zufälligem Probieren ist eine eigene Übertragung eines Konvergenzsatzes und gilt für die gewählten Aktionen, nicht für die Q-Werte; gemessen ist, dass der zufällige Lerner im Median in 10 von 11 Kombinationen auf diesem Ziel liegt.
+* Das Ziel bei zufälligem Probieren ist eine eigene Übertragung eines Konvergenzsatzes. Gemessen ist, dass der zufällige Lerner im Median in 10 von 11 Kombinationen auf diesem Ziel liegt; verglichen sind damit die gewählten Aktionen, nicht die Q-Werte, die nach 200 000 Schritten noch weit vom Grenzwert entfernt sein können.
 * Die Demo sagt nicht, wie viel Gedächtnis man bräuchte; das zeigt [Wie weit zurück?](https://github.com/sebastianhanisch-net/gedaechtnis-fenster-demo) mit bekanntem Modell.
 
 ## Quellen

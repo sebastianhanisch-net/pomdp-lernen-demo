@@ -35,7 +35,7 @@ ABSTIMMUNG_KURZ_LAUF = "Bei 30 000 Schritten rechnen die Lerner mit den Einstell
 FACHTEIL_GESCHENKT = (
     "**Mit geschenktem Anfang (Startfenster eigen), Median nach 200 000 Schritten** (getrennt abgestimmt). Diese Lerner lernen in einem einzigen langen Lauf "
     "**ohne Neustarts**, das Gedächtnis ist zu Beginn mit dem Zeichen 0 gefüllt; nur bewertet wird mit den aus dem Modell gesetzten kurzen Vorgeschichten. "
-    "Auch das Ziel bei zufälligem Probieren ist hier ohne Neustarts gerechnet und deshalb ein anderes als oben. „Präfix allein“: nur der geschenkte Anfang, "
+    "Auch das Ziel bei zufälligem Probieren ist hier ohne Neustarts gerechnet; bei den Gedächtnissen aus nur Meldungen ist es ein anderes als oben, mit eigener Aktion dasselbe. „Präfix allein“: nur der geschenkte Anfang, "
     "in allen vollen Fenstern dieselbe feste Aktion, ohne Lernen."
 )
 
@@ -55,7 +55,7 @@ GRENZEN = """
 * Zwei Welten (Tiger mit Gehör 0,85 und 0,95, Gang mit Sensor 0,9), Gedächtnis höchstens fünf Zeichen. Größere Welten und längere Gedächtnisse sind nicht gemessen.
 * „Beste Regel dieses Gedächtnisses“ ist bei den längeren Gedächtnissen ein **gefundener** Wert aus einer Suche (ein Lerner könnte ihn übertreffen); das beste Verfahren wird je Kombination nachträglich gewählt.
 * Welcher Lerner vorn liegt, hängt vom Lernbudget ab: Nach 200 000 Schritten liegt der abnehmende im Median in keiner Kombination hinter einem anderen (allein vorn in 5, sonst gleichauf), nach 30 000 Schritten (mit den auf 200 000 Schritte abgestimmten Einstellungen) liegt der konstante in 5 Kombinationen allein vorn.
-* Das „Ziel bei zufälligem Probieren“ ist eine Übertragung eines Konvergenzsatzes (Kara und Yüksel 2023, dort mit etwas anderem Fenster) und gilt für die gewählten Aktionen, nicht für die Q-Werte.
+* Das „Ziel bei zufälligem Probieren“ ist eine Übertragung eines Konvergenzsatzes (Kara und Yüksel 2023, dort mit etwas anderem Fenster). Verglichen sind die gewählten Aktionen, nicht die Q-Werte: Diese können nach 200 000 Schritten noch weit vom Grenzwert entfernt sein.
 """
 
 FACHTEIL_STARTFENSTER = """
@@ -71,7 +71,7 @@ Abgestimmt wird je Welt, Gedächtnis und Lerner auf den mittleren Ertrag nach 20
 
 **Bewertung.** Die gelernte Tabelle mit ihren Zufallsentscheidungen wird als Regler exakt bewertet (lineares System über Zustand und Fenster). Das Ziel bei zufälligem Probieren wird dagegen mit gleichen Anteilen bei Gleichstand bewertet.
 
-**Konvergenz.** Kara und Yüksel (2023) zeigen: Lernt man Q auf einem Fenster mit Lernrate 1/(1 + Besuche) und unabhängiger zufälliger Erkundung, und hat der versteckte Zustand dabei eine eindeutige stationäre Verteilung, dann konvergiert Q gegen den Fixpunkt einer Ersatz-MDP auf den Fenstern. Ihr Fenster besteht aus N + 1 Meldungen und N Aktionen; das Fenster hier (k Paare oder k Meldungen) ist ein anderes, die Rechnung ist deshalb eine eigene Übertragung. Vor dem Zitieren am Original prüfen.
+**Konvergenz.** Kara und Yüksel (2023) zeigen: Lernt man Q auf einem Fenster mit Lernrate 1/(1 + Besuche) und unabhängiger zufälliger Erkundung, werden die Paare aus Fenster und Aktion unendlich oft besucht und hat der versteckte Zustand dabei eine eindeutige stationäre Verteilung, dann konvergiert Q gegen den Fixpunkt einer Ersatz-MDP auf den Fenstern. Ihr Fenster besteht aus N + 1 Meldungen und N Aktionen; das Fenster hier (k Paare oder k Meldungen) ist ein anderes, die Rechnung ist deshalb eine eigene Übertragung. Vor dem Zitieren am Original prüfen.
 """
 
 FACHTEIL_HAND = """

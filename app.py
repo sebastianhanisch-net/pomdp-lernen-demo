@@ -74,7 +74,7 @@ with st.sidebar:
     erste = C.ERSTE_AKTION[C.teile_zelle(zelle2)[0]]
     anteil = st.select_slider(f"Anteil von „{erste}“ beim Probieren", options=list(C.ANTEILE), format_func=lambda p: f"{p} %", key=ANTEIL_KEY,
                               disabled=not ev.regler_wirkt(zellen[zelle2]),
-                              help="Wie oft der Lerner beim zufälligen Probieren die erste Aktion wählt. Ausgegraut: bei dieser Welt und diesem Gedächtnis ändert er nichts.")
+                              help="Wie oft der Lerner beim zufälligen Probieren die erste Aktion wählt. Ausgegraut: zwischen 20 und 80 % ändert er hier nichts.")
 
 sync_query_params()
 

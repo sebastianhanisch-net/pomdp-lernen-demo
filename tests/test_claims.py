@@ -52,7 +52,7 @@ def test_exakte_zaehlung_ist_kleiner(daten):
 
 def test_regler_wirkt_in_so_vielen_kombinationen_wie_genannt(daten):
     n = sum(ev.regler_wirkt(z) for z in daten["zellen"].values())
-    assert f"in {n} von {len(daten['zellen'])} Kombinationen hängt es davon ab, wie oft er welche Aktion probiert" in README
+    assert f"in {n} von {len(daten['zellen'])} Kombinationen ändert es sich, wenn der Anteil der ersten Aktion zwischen 20 und 80 % variiert wird" in README
 
 
 def test_preset_hilfe_drei_kommen_nahe(daten):
