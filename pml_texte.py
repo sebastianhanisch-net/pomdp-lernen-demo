@@ -13,7 +13,7 @@ REIHE = (
 EINLEITUNG = """
 Manchmal sieht man den Zustand der Welt nicht und kennt auch ihre Regeln nicht: Man kann nur **ausprobieren**, hat eine verrauschte **Meldung** und eine **Belohnung**.
 Ein Lerner (**Q-Learning** mit einer Tabelle) merkt sich dann nur eine kurze Vorgeschichte, sein **Gedächtnis**, etwa die letzten drei Meldungen.
-Die Frage: **Findet er die beste Regel, die mit diesem Gedächtnis möglich ist?**
+Die Frage: **Findet er die beste Regel, die je Gedächtnisinhalt eine feste Aktion wählt?**
 """
 
 SO_FUNKTIONIERT = """

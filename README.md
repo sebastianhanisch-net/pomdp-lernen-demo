@@ -1,6 +1,6 @@
 # Lernen, ohne alles zu sehen: Findet ein Lerner die beste Regel für sein Gedächtnis?
 
-Ein Lerner, der den Zustand der Welt nicht sieht und ihre Regeln nicht kennt, probiert aus (Q-Learning mit einer Tabelle) und merkt sich nur die letzten Meldungen, sein **Gedächtnis**. Findet er die beste Regel, die mit diesem Gedächtnis überhaupt möglich ist?
+Ein Lerner, der den Zustand der Welt nicht sieht und ihre Regeln nicht kennt, probiert aus (Q-Learning mit einer Tabelle) und merkt sich nur die letzten Meldungen, sein **Gedächtnis**. Findet er die beste Regel, die je Gedächtnisinhalt eine feste Aktion wählt?
 
 **[→ Demo live ausprobieren](https://sebastianhanisch-pomdp-lernen-demo.streamlit.app/)** · [GitHub](https://github.com/sebastianhanisch-net/pomdp-lernen-demo)
 
